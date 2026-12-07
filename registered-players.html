@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registered IPL Players</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 32px 16px;
+            min-height: 100vh;
+            box-sizing: border-box;
+            background: #0f2c59 url('images/ipl1.webp') center / cover fixed;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: #333333;
+        }
+
+        .logo-container {
+            margin: 0 0 24px;
+            text-align: center;
+        }
+
+        .logo-container img {
+            width: 180px;
+            height: auto;
+        }
+
+        .players-card {
+            width: 100%;
+            max-width: 1000px;
+            padding: 32px;
+            box-sizing: border-box;
+            border-radius: 12px;
+            background: #f5f8ff;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            color: #0c2340;
+            font-size: 24px;
+        }
+
+        #dataStatus {
+            min-height: 1.2em;
+            margin: 12px 0;
+            color: #0c2340;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #ffffff;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            border: 1px solid #b0c4de;
+            text-align: left;
+        }
+
+        th {
+            background: #e8eef8;
+            color: #0c2340;
+        }
+
+        .navigation {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 22px;
+        }
+
+        .navigation a {
+            color: #0a2240;
+            font-weight: 600;
+        }
+
+        @media (max-width: 600px) {
+            .players-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="logo-container">
+        <img src="images/ipl_logo.png" alt="TATA IPL Logo">
+    </div>
+
+    <main class="players-card">
+        <h1>Registered Players</h1>
+        <p id="dataStatus" role="status" aria-live="polite">Loading registrations...</p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Player Name</th>
+                        <th>Nationality</th>
+                        <th>Country</th>
+                        <th>Position</th>
+                        <th>Base Price (Lakhs INR)</th>
+                    </tr>
+                </thead>
+                <tbody id="playersTableBody"></tbody>
+            </table>
+        </div>
+        <nav class="navigation" aria-label="Player pages">
+            <a href="dashboard.html">Back to dashboard</a>
+            <a href="blah%20(original).html">Back to registration</a>
+            <a href="registered-players.html">Refresh player list</a>
+        </nav>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script>
+        const SUPABASE_URL = "https://gtxwpytqdbvzwkvpbsbo.supabase.co";
+        const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_LdpLXZwLE8x3W-hJjOtRpA_zME2hr2J";
+        const dataStatus = document.getElementById("dataStatus");
+        const tableBody = document.getElementById("playersTableBody");
+
+        async function loadPlayers() {
+            if (!window.supabase) {
+                dataStatus.textContent = "Could not load Supabase. Check your internet connection and reload.";
+                return;
+            }
+
+            const supabaseClient = window.supabase.createClient(
+                SUPABASE_URL,
+                SUPABASE_PUBLISHABLE_KEY
+            );
+
+            try {
+                const { data, error } = await supabaseClient
+                    .from("players")
+                    .select("player_name, nationality, country_name, position, base_price")
+                    .order("created_at", { ascending: false });
+
+                if (error) {
+                    throw error;
+                }
+
+                tableBody.replaceChildren();
+                data.forEach(player => {
+                    const row = document.createElement("tr");
+                    [
+                        player.player_name,
+                        player.nationality,
+                        player.country_name,
+                        player.position,
+                        `${player.base_price} Lakhs`
+                    ].forEach(value => {
+                        const cell = document.createElement("td");
+                        cell.textContent = value;
+                        row.appendChild(cell);
+                    });
+                    tableBody.appendChild(row);
+                });
+
+                dataStatus.textContent = data.length
+                    ? `${data.length} registration(s) loaded.`
+                    : "No registrations yet.";
+            } catch (error) {
+                console.error("Could not load player registrations:", error);
+                dataStatus.textContent = `Could not load registrations: ${error.message}`;
+            }
+        }
+
+        loadPlayers();
+    </script>
+</body>
+</html>

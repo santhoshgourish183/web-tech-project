@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Player Registration Portal</title>
+    <style>
+        /* Global Styles & Patterned Background */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background-color: #0f2c59; /* Deep IPL Blue */
+            background-image: url('images/ipl1.webp');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #333333;
+        }
+
+        /* Top Brand Logo Container */
+        .logo-container {
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .logo-container img {
+            width: 180px;
+            height: auto;
+        }
+
+        /* The Isolated White Form Card Shield */
+        .registration-card {
+            background-color: #f5f8ff; /* Clean light tinted background card */
+            width: 90%;
+            max-width: 540px;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+            box-sizing: border-box;
+        }
+
+        /* Main Form Title Header with Functional Icons */
+        .card-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-size: 24px;
+            font-weight: 700;
+            color: #0c2340;
+            margin-top: 0;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .card-header span.icon {
+            font-size: 22px;
+            color: #6c7a89;
+        }
+
+        /* Stacked Form Alignment Units */
+        .form-group {
+            margin-bottom: 22px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-weight: 700;
+            font-size: 15px;
+            color: #000000;
+            margin-bottom: 8px;
+        }
+
+        /* Standardized Form Input Elements */
+        input[type="text"], input[type="number"], select {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #b0c4de;
+            border-radius: 6px;
+            font-size: 15px;
+            background-color: #ffffff;
+            color: #333333;
+            box-sizing: border-box;
+            transition: border-color 0.2s;
+        }
+
+        input[type="text"]::placeholder {
+            color: #999999;
+            font-style: italic;
+        }
+
+        input[type="text"]:focus, input[type="number"]:focus, select:focus {
+            border-color: #1a237e;
+            outline: none;
+        }
+
+        /* Horizontal Inline Radio Button Placements */
+        .radio-inline-group {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 22px;
+        }
+
+        .radio-inline-group .group-title {
+            font-weight: 700;
+            font-size: 15px;
+            color: #000000;
+        }
+
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .radio-option input[type="radio"] {
+            margin: 0;
+            cursor: pointer;
+            width: 16px;
+            height: 16px;
+        }
+
+        /* Bottom Row Button Container Layout */
+        .button-actions-container {
+            display: flex;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        /* Primary Action Submit Trigger */
+        .btn-proceed {
+            flex: 2;
+            background-color: #0a2240; /* Dark Corporate Blue Accent */
+            color: #ffffff;
+            border: none;
+            padding: 14px;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            border-radius: 6px;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: background-color 0.2s;
+        }
+
+        .btn-proceed:hover {
+            background-color: #12335c;
+        }
+
+        /* Secondary Clear Reset Trigger */
+        .btn-clear {
+            flex: 1;
+            background-color: #e0e0e0;
+            color: #333333;
+            border: none;
+            padding: 14px;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-clear:hover {
+            background-color: #d2d2d2;
+        }
+
+        #submissionStatus {
+            min-height: 1.2em;
+            margin: 12px 0 0;
+            color: #0c2340;
+        }
+
+        .players-page-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #0a2240;
+            font-weight: 600;
+        }
+
+        /* Fixed Project Sticky Bottom Footer */
+        .portal-footer {
+            margin-top: 40px;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.6);
+            text-align: center;
+            letter-spacing: 0.3px;
+        }
+
+        .portal-footer strong {
+            color: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Brand Logo Container -->
+    <div class="logo-container">
+        <img src="images/ipl_logo.png" alt="TATA IPL Logo">
+    </div>
+
+    <!-- The Isolated White Form Card Shield -->
+    <div class="registration-card">
+        <h2 class="card-header">
+            <span class="icon">🌐</span> Player Registration Portal <span class="icon">👤</span>
+        </h2>
+
+        <form id="registrationForm" action="http://localhost:8080/PlayerServlet" method="POST">
+            
+            <!-- Text Input Element -->
+            <div class="form-group">
+                <label for="playerName">Player Name:</label>
+                <input type="text" id="playerName" name="playerName" placeholder="e.g., Rohit Sharma" maxlength="100" required>
+            </div>
+
+            <!-- Horizontal Inline Radio Button Placements -->
+            <div class="radio-inline-group">
+                <span class="group-title">Player Nationality:</span>
+                <label class="radio-option">
+                    <input type="radio" name="nationality" value="Indian" checked onclick="toggleCountryField(true)"> Indian
+                </label>
+                <label class="radio-option">
+                    <input type="radio" name="nationality" value="Overseas" onclick="toggleCountryField(false)"> Overseas
+                </label>
+            </div>
+
+            <!-- Contextual Country Field -->
+            <div class="form-group" id="countryGroup">
+                <label for="countryName">Country Name:</label>
+                <input type="text" id="countryName" name="countryName" placeholder="e.g., India" maxlength="80" required>
+            </div>
+
+            <!-- Dropdown Selection Form Element -->
+            <div class="form-group">
+                <label for="position">Select Your Playing Position:</label>
+                <select id="position" name="position">
+                    <option value="Batsman">Batsman</option>
+                    <option value="Bowler">Bowler</option>
+                    <option value="All-Rounder">All-Rounder</option>
+                    <option value="Wicketkeeper">Wicketkeeper</option>
+                </select>
+            </div>
+
+            <!-- Syllabus Validation Field: Numerical Input Box -->
+            <div class="form-group">
+                <label for="basePrice">Base Price (in Lakhs INR):</label>
+                <input type="number" id="basePrice" name="basePrice" value="20" min="20" step="any" required>
+            </div>
+
+            <!-- Bottom Row Button Container Layout -->
+            <div class="button-actions-container">
+                <button type="submit" class="btn-proceed">Proceed to Registration</button>
+                <button type="reset" class="btn-clear" onclick="resetFormCustom()">Clear Form</button>
+            </div>
+
+        </form>
+
+        <p id="submissionStatus" role="status" aria-live="polite"></p>
+        <a class="players-page-link" href="dashboard.html">Open dashboard</a>
+        <br>
+        <a class="players-page-link" href="registered-players.html">View registered players</a>
+    </div>
+
+    <!-- Fixed Project Sticky Bottom Footer -->
+    <div class="portal-footer">
+        Copyright © TATA IPL 2026 | Powered by <strong>[Example Tech]</strong>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Client-Side Form Validations, Supabase Storage & Dynamic Changes -->
+    <script>
+        const SUPABASE_URL = "https://gtxwpytqdbvzwkvpbsbo.supabase.co";
+        const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_LdpLXZwLE8x3W-hJjOtRpA_zME2hr2J";
+        const isSupabaseConfigured =
+            SUPABASE_URL !== "PASTE_YOUR_PROJECT_URL_HERE" &&
+            SUPABASE_PUBLISHABLE_KEY !== "PASTE_YOUR_PUBLISHABLE_OR_ANON_KEY_HERE";
+        const supabaseClient = isSupabaseConfigured && window.supabase
+            ? window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY)
+            : null;
+
+        const registrationForm = document.getElementById("registrationForm");
+        const submissionStatus = document.getElementById("submissionStatus");
+
+        // Automatic text injection based on radio interaction
+        function toggleCountryField(isIndian) {
+            let countryInput = document.getElementById("countryName");
+            if (isIndian) {
+                countryInput.value = "India";
+            } else {
+                countryInput.value = "";
+                countryInput.placeholder = "e.g., Australia, England";
+            }
+        }
+
+        // Sets default state seamlessly when browser compiles page
+        window.onload = function() {
+            toggleCountryField(true);
+        };
+
+        // Resets the custom dynamic field configurations smoothly
+        function resetFormCustom() {
+            setTimeout(() => {
+                toggleCountryField(true);
+                submissionStatus.textContent = "";
+            }, 10);
+        }
+
+        async function handleRegistration(event) {
+            event.preventDefault();
+
+            if (!supabaseClient) {
+                submissionStatus.textContent =
+                    "Supabase is not configured. Check the project URL and publishable key in the script.";
+                return false;
+            }
+
+            if (!validatePhase1()) {
+                return false;
+            }
+
+            const formData = new FormData(event.currentTarget);
+            const player = {
+                player_name: formData.get("playerName").trim(),
+                nationality: formData.get("nationality"),
+                country_name: formData.get("countryName").trim(),
+                position: formData.get("position"),
+                base_price: Number(formData.get("basePrice"))
+            };
+            const submitButton = registrationForm.querySelector('[type="submit"]');
+
+            submitButton.disabled = true;
+            submissionStatus.textContent = "Checking and saving registration...";
+
+            try {
+                const { error } = await supabaseClient
+                    .from("players")
+                    .insert(player);
+
+                if (error) {
+                    throw error;
+                }
+
+                submissionStatus.textContent = "Saved. Opening the registration response...";
+                registrationForm.submit();
+            } catch (error) {
+                console.error("Could not save player registration:", error);
+                submissionStatus.textContent = error.code === "23505"
+                    ? "A player with this name is already registered."
+                    : `Could not save registration: ${error.message}`;
+            } finally {
+                submitButton.disabled = false;
+            }
+
+            return false;
+        }
+
+        // Core JavaScript Verification Engine matching Syllabus Outcomes
+        function validatePhase1() {
+            let name = document.getElementById("playerName").value.trim();
+            let country = document.getElementById("countryName").value.trim();  
+            let price = Number(document.getElementById("basePrice").value);
+
+            if (name === "") {
+                alert("⛔ Player Name field cannot be left blank!");
+                return false;
+            }
+            if (country === "") {
+                alert("⛔ Country Name field cannot be left blank!");
+                return false;
+            }
+            if (!Number.isFinite(price) || price < 20) {
+                alert("⛔ Minimum IPL base price is restricted to 20 Lakhs!");
+                return false;
+            }
+            return true; // Form submission proceeds safely
+        }
+
+        registrationForm.addEventListener("submit", handleRegistration);
+    </script>
+</body>
+</html>

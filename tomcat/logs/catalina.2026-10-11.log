@@ -1,0 +1,203 @@
+11-Oct-2026 11:23:36.961 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.121
+11-Oct-2026 11:23:36.967 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Aug 12 2026 19:38:16 UTC
+11-Oct-2026 11:23:36.967 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.121.0
+11-Oct-2026 11:23:36.967 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-Oct-2026 11:23:36.967 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-Oct-2026 11:23:36.967 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-Oct-2026 11:23:36.967 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+11-Oct-2026 11:23:36.967 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.12+8-LTS-286
+11-Oct-2026 11:23:36.967 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+11-Oct-2026 11:23:36.967 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 11:23:36.967 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\conf\logging.properties
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 11:23:36.988 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\temp
+11-Oct-2026 11:23:37.046 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.8] using APR version [1.7.6].
+11-Oct-2026 11:23:37.047 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+11-Oct-2026 11:23:37.047 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+11-Oct-2026 11:23:37.052 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.21 9 Jun 2026]
+11-Oct-2026 11:23:37.353 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 11:23:37.388 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [699] milliseconds
+11-Oct-2026 11:23:37.458 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-Oct-2026 11:23:37.458 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.121]
+11-Oct-2026 11:23:37.472 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\docs]
+11-Oct-2026 11:23:37.851 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\docs] has finished in [378] ms
+11-Oct-2026 11:23:37.851 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\examples]
+11-Oct-2026 11:23:38.292 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\examples] has finished in [441] ms
+11-Oct-2026 11:23:38.294 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\host-manager]
+11-Oct-2026 11:23:38.337 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\host-manager] has finished in [42] ms
+11-Oct-2026 11:23:38.337 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\manager]
+11-Oct-2026 11:23:38.381 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\manager] has finished in [43] ms
+11-Oct-2026 11:23:38.382 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\ROOT]
+11-Oct-2026 11:23:38.423 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\ROOT] has finished in [42] ms
+11-Oct-2026 11:23:38.427 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 11:23:38.484 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1092] milliseconds
+11-Oct-2026 11:27:47.197 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+11-Oct-2026 11:27:47.202 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 11:27:47.651 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-Oct-2026 11:27:47.785 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 11:27:47.800 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 11:27:59.480 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.121
+11-Oct-2026 11:27:59.485 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Aug 12 2026 19:38:16 UTC
+11-Oct-2026 11:27:59.485 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.121.0
+11-Oct-2026 11:27:59.486 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-Oct-2026 11:27:59.486 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-Oct-2026 11:27:59.486 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-Oct-2026 11:27:59.487 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+11-Oct-2026 11:27:59.487 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.12+8-LTS-286
+11-Oct-2026 11:27:59.487 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+11-Oct-2026 11:27:59.487 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 11:27:59.488 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 11:27:59.497 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-Oct-2026 11:27:59.497 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+11-Oct-2026 11:27:59.498 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+11-Oct-2026 11:27:59.498 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-Oct-2026 11:27:59.498 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-Oct-2026 11:27:59.498 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-Oct-2026 11:27:59.498 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-Oct-2026 11:27:59.499 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\conf\logging.properties
+11-Oct-2026 11:27:59.499 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-Oct-2026 11:27:59.499 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+11-Oct-2026 11:27:59.499 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+11-Oct-2026 11:27:59.499 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+11-Oct-2026 11:27:59.499 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+11-Oct-2026 11:27:59.499 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 11:27:59.500 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 11:27:59.500 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\temp
+11-Oct-2026 11:27:59.504 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.8] using APR version [1.7.6].
+11-Oct-2026 11:27:59.504 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+11-Oct-2026 11:27:59.504 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+11-Oct-2026 11:27:59.512 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.21 9 Jun 2026]
+11-Oct-2026 11:27:59.803 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 11:27:59.829 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [561] milliseconds
+11-Oct-2026 11:27:59.893 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-Oct-2026 11:27:59.894 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.121]
+11-Oct-2026 11:27:59.904 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\docs]
+11-Oct-2026 11:28:00.296 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\docs] has finished in [391] ms
+11-Oct-2026 11:28:00.298 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\examples]
+11-Oct-2026 11:28:00.888 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\examples] has finished in [591] ms
+11-Oct-2026 11:28:00.889 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\host-manager]
+11-Oct-2026 11:28:00.943 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\host-manager] has finished in [53] ms
+11-Oct-2026 11:28:00.943 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\manager]
+11-Oct-2026 11:28:00.993 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\manager] has finished in [49] ms
+11-Oct-2026 11:28:00.994 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\ROOT]
+11-Oct-2026 11:28:01.046 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\ROOT] has finished in [53] ms
+11-Oct-2026 11:28:01.052 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 11:28:01.115 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1285] milliseconds
+11-Oct-2026 11:44:12.097 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+11-Oct-2026 11:44:12.101 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 11:44:12.336 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-Oct-2026 11:44:12.385 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 11:44:12.405 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 11:44:18.880 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.121
+11-Oct-2026 11:44:18.889 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Aug 12 2026 19:38:16 UTC
+11-Oct-2026 11:44:18.889 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.121.0
+11-Oct-2026 11:44:18.891 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-Oct-2026 11:44:18.891 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-Oct-2026 11:44:18.891 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-Oct-2026 11:44:18.891 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+11-Oct-2026 11:44:18.891 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.12+8-LTS-286
+11-Oct-2026 11:44:18.891 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+11-Oct-2026 11:44:18.891 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 11:44:18.891 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 11:44:18.900 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-Oct-2026 11:44:18.900 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+11-Oct-2026 11:44:18.900 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+11-Oct-2026 11:44:18.900 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-Oct-2026 11:44:18.900 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-Oct-2026 11:44:18.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-Oct-2026 11:44:18.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-Oct-2026 11:44:18.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\conf\logging.properties
+11-Oct-2026 11:44:18.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-Oct-2026 11:44:18.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+11-Oct-2026 11:44:18.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+11-Oct-2026 11:44:18.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+11-Oct-2026 11:44:18.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+11-Oct-2026 11:44:18.902 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 11:44:18.905 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 11:44:18.905 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\temp
+11-Oct-2026 11:44:18.905 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.8] using APR version [1.7.6].
+11-Oct-2026 11:44:18.910 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+11-Oct-2026 11:44:18.910 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+11-Oct-2026 11:44:18.916 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.21 9 Jun 2026]
+11-Oct-2026 11:44:19.255 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 11:44:19.276 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [616] milliseconds
+11-Oct-2026 11:44:19.345 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-Oct-2026 11:44:19.352 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.121]
+11-Oct-2026 11:44:19.356 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\docs]
+11-Oct-2026 11:44:19.715 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\docs] has finished in [359] ms
+11-Oct-2026 11:44:19.715 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\examples]
+11-Oct-2026 11:44:20.211 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\examples] has finished in [496] ms
+11-Oct-2026 11:44:20.211 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\host-manager]
+11-Oct-2026 11:44:20.245 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\host-manager] has finished in [34] ms
+11-Oct-2026 11:44:20.245 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\manager]
+11-Oct-2026 11:44:20.289 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\manager] has finished in [42] ms
+11-Oct-2026 11:44:20.289 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\ROOT]
+11-Oct-2026 11:44:20.323 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\ROOT] has finished in [34] ms
+11-Oct-2026 11:44:20.328 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 11:44:20.386 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1105] milliseconds
+11-Oct-2026 12:31:40.457 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+11-Oct-2026 12:31:40.460 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 12:31:40.693 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-Oct-2026 12:31:40.752 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 12:31:40.768 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 12:31:46.981 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.121
+11-Oct-2026 12:31:46.990 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Aug 12 2026 19:38:16 UTC
+11-Oct-2026 12:31:46.990 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.121.0
+11-Oct-2026 12:31:46.990 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-Oct-2026 12:31:46.990 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-Oct-2026 12:31:46.990 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-Oct-2026 12:31:46.990 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-17
+11-Oct-2026 12:31:46.990 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.12+8-LTS-286
+11-Oct-2026 12:31:46.990 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+11-Oct-2026 12:31:46.993 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 12:31:46.993 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\conf\logging.properties
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat
+11-Oct-2026 12:31:47.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\temp
+11-Oct-2026 12:31:47.017 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.3.8] using APR version [1.7.6].
+11-Oct-2026 12:31:47.017 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+11-Oct-2026 12:31:47.017 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+11-Oct-2026 12:31:47.025 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.21 9 Jun 2026]
+11-Oct-2026 12:31:47.373 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 12:31:47.415 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [690] milliseconds
+11-Oct-2026 12:31:47.498 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-Oct-2026 12:31:47.498 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.121]
+11-Oct-2026 12:31:47.508 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\docs]
+11-Oct-2026 12:31:47.933 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\docs] has finished in [424] ms
+11-Oct-2026 12:31:47.936 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\examples]
+11-Oct-2026 12:31:48.465 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\examples] has finished in [529] ms
+11-Oct-2026 12:31:48.465 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\host-manager]
+11-Oct-2026 12:31:48.523 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\host-manager] has finished in [56] ms
+11-Oct-2026 12:31:48.523 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\manager]
+11-Oct-2026 12:31:48.584 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\manager] has finished in [61] ms
+11-Oct-2026 12:31:48.593 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\ROOT]
+11-Oct-2026 12:31:48.637 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\santh\OneDrive\PROJECTS\web tech\tomcat\webapps\ROOT] has finished in [44] ms
+11-Oct-2026 12:31:48.643 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+11-Oct-2026 12:31:48.699 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1284] milliseconds
